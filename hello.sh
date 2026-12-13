@@ -1,1 +1,1 @@
-echo "Hi from Git"
+echo "Good morning from Git"
